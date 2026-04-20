@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Autok_konzolos_4_20", "Autok_konzolos_4_20\Autok_konzolos_4_20.csproj", "{75DED679-6D48-4EAB-B01C-A24161922C4F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75DED679-6D48-4EAB-B01C-A24161922C4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75DED679-6D48-4EAB-B01C-A24161922C4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75DED679-6D48-4EAB-B01C-A24161922C4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75DED679-6D48-4EAB-B01C-A24161922C4F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B95BDB7A-5265-4832-BC95-C92427D5899D}
+	EndGlobalSection
+EndGlobal
